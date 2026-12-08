@@ -2,6 +2,12 @@
 
 [문제 링크](https://school.programmers.co.kr/learn/courses/30/lessons/120826) 
 
+## 💭 풀이 기록
+
+**상태:** ✅ 혼자 해결
+
+**느낀 점:** `String.replace(CharSequence, CharSequence)` 이렇게 쉬운 메서드도 존재한다!
+
 ### 성능 요약
 
 메모리: 80.4 MB, 시간: 0.04 ms, 언어: Java
